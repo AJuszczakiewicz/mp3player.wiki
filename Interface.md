@@ -1,3 +1,3 @@
 Interface model:
 
-![](https://imgur.com/Twnvu27)
+![Player interface mockup](https://imgur.com/Twnvu27)
