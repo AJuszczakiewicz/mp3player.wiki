@@ -1,1 +1,3 @@
-![](https://imgur.com/a/YM5O4OD)
+Interface model:
+
+![](https://imgur.com/Twnvu27)
