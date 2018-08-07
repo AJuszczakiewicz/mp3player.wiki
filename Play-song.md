@@ -1,32 +1,25 @@
 ```
-import javax.media.*;
-import java.net.*;
-import java.io.*;
-import java.util.*;
+package com.company;
 
-public class AudioPlay {
+import javazoom.jl.player.Player;
+import java.io.FileInputStream;
 
-    public static void main(String args[]) throws Exception {
 
-        // Take the path of the audio file from command line
-        File f = new File(args[0]);
+public class Main {
 
-        // Create a Player object that realizes the audio
-        final Player p = Manager.createRealizedPlayer(f.toURI().toURL());
+    public static void main(String[] args) {
 
-        // Start the music
-        p.start();
+        try {
+            FileInputStream fis = new FileInputStream("C:\\Users\\Lex\\Desktop\\Familiar.mp3");
+            Player playMp3 = new Player(fis);
 
-        // Create a Scanner object for taking input from cmd
-        Scanner s = new Scanner(System.in);
+            playMp3.play();
 
-        // Read a line and store it in st
-        String st = s.nextLine();
-
-        // If user types 's', stop the audio
-        if (st.equals("s")) {
-            p.stop();
+        } catch(Exception e) {
+            System.out.println(e);
         }
+
     }
 }
 ```
+
